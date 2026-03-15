@@ -1,0 +1,23 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.versions
+pom.xml.releaseBackup
+poms/
+*.releaseMojo.backup
+maven-eclipse.xml
+maven-compiler-plugin-*.jar
+
+# Java
+*.class
+
+# IDE-specific files (Eclipse, IntelliJ, NetBeans, VS Code)
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+*.swp
+*.log
+
